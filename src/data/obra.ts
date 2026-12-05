@@ -140,6 +140,17 @@ export const OBRA: Pieza[] = [
     img: 'cientifico.jpg',
     en: { titulo: 'Científico por un día (Scientist for a day), season II', rol: 'Music', ficha: '12-episode series · MinCiencias, RTVC–Señal Colombia and SENA', enlaceTexto: 'Watch the series on Colombia Aprende' },
   },
+  {
+    id: 'carnaval-del-chontaduro',
+    titulo: 'Carnaval del Chontaduro',
+    categoria: 'documental',
+    quien: ['juan'],
+    rol: 'Sonido',
+    ficha: 'Documental · Colectivo Popuña',
+    video: 'T0-MPtUvWsg',
+    img: 'T0-MPtUvWsg.jpg',
+    en: { titulo: 'Carnaval del Chontaduro (Peach palm carnival)', rol: 'Sound', ficha: 'Documentary · Colectivo Popuña' },
+  },
 
   // --- Cine, animación y escena
   {
