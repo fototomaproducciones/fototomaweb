@@ -76,6 +76,24 @@ export const OBRA: Pieza[] = [
 
   // --- Documental y series
   {
+    id: 'pereira-terremoto',
+    titulo: 'Memorias del terremoto en Pereira. El ruido del tejerse',
+    categoria: 'documental',
+    quien: ['martin'],
+    rol: 'Música original',
+    ficha: 'Documental · Dial y RED Quynza · 2026',
+    video: 'qih0jCllBKU',
+    img: 'qih0jCllBKU.jpg',
+    destacada: true,
+    nota: 'Más de treinta personas cuentan el terremoto del 10 de agosto de 2026 y los días en que la propia gente sacó a sus vecinos de los escombros.',
+    en: {
+      titulo: 'Memories of the Pereira earthquake. The noise of weaving together',
+      rol: 'Original music',
+      ficha: 'Documentary · Dial and RED Quynza · 2026',
+      nota: 'More than thirty people recount the earthquake of August 10, 2026, and the days when people themselves pulled their neighbors from the rubble.',
+    },
+  },
+  {
     id: 'currulao',
     titulo: 'Currulao y músicas del Pacífico Sur',
     categoria: 'documental',
